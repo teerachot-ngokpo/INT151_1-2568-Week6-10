@@ -1,0 +1,8 @@
+week07
+โจทย์ข้อ 1 คือ สร้าง <li> element และ text เป็น 
+Matcha และตั้ง attribute "special และทำให้ text เป็นสีเขียว"
+โดยผมสร้างตัวแปร divElement เผื่อ get element id="drink"
+, pElement เพื่อสร้าง element <li>, idAttr สร้าง attribute id
+และ set value ของ idAttr เป็น special จากนั้นใช้ pElement.setAttributeNode(idAttr)
+เพื่อให้ attribute id กับ pElement จากนั้นใช้ pElement.setAttribute("style","color:green")
+เพื่อทำให้ text เป็นสีเขียว และ divElement.appendChild(pElement) เพื่อใส่ pElement ใน divElement
