@@ -1,0 +1,9 @@
+week06
+เป็นการทำ project quote manager
+โดยมี function addQuote,deleteQuote,updateQuote,getAllQuotes
+เริ่มแรกคือ addQuote มี paramiter quote เพื่อรับ quote และ author มาแล้ว push เข้า quote=[] เพื่อเก็บ
+deleteQuote มี paramiter id รับค่า index ต่ำแหน่งของ quote ที่ต้องการลบ โดยภายในมีการสร้างตัวแปร index เพื่อนำ id ที่รับมามาหาต่ำแหน่ง โดยใช้ quotes.findIndex
+จากนั้นใช้ splice เพิ่อลบตามต่ำแหน่งนั้น
+updateQuote รับ paramiter 2 ตัวคือ idที่ทำงานเหมือนของ deleteQuote และ updatedQuote เพื่อรับข้อมูลที่จะเปลี่ยนแปลง จากนั้นเมื่อระบุต่ำแหน่งได้แล้ว
+quote ที่ต่ำแหน่งนั้น = updatedQuote แล้ว return กลับไปที่ quotes
+getAllQuotes คือการเรียง quotes มาแสดง quote ทั้งหมดที่อยู่ข้างใน

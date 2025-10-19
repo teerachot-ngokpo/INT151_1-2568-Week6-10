@@ -1,0 +1,7 @@
+week08 ให้สร้าง function renderQuotes() โดยภายใน function ให้ทำการ clear quoteList element และทำการแสดง quote ทั้งหมดที่มีภายใน quote-list
+โดยผมเขียน code ตั้งตัวแปร quoteList เพื่อดึง element quote-list มา จากนั้น import addQuote, getAllQuotes จาก quote.js มาแล้ว
+ใช้ function addQuote ตัวอย่างเข้าไป
+ต่อจากนั้นสร้าง function renderQuotes() ภายในตั้งตัวแปร quotes = getAllQuotes() เพื่อดึง quote ทั้งหมดมาเก็บไว้ ต่อมาคือ quoteList.innerHTML = ""; เพื่อเป็นการทำให้
+element quote-list ว่าง แล้วใช้ quotes.forEach เพื่อทำ function loop โดยมี parameter เป็น quote เพื่อไว้แทน quote แต่ละตัวใน quotes 
+ภายใน loop ทำการตั้งตัวแปร p = document.createElement("p"); เพื่อสร้าง element p ใหม่ จากนั้นทำ p.textContent = `"${quote.content}" — ${quote.author}`
+เพื่อกำหนดให้ภายใน element p มีข้อมูล quote แล้วผู้เขียน  แล้วทำการ quoteList.appendChild(p) เพื่อเพิ่ม element p เข้าไปใน element quote-list

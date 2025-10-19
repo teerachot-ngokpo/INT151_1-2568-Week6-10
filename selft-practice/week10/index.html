@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Setting Page</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        transition: all 0.3s;
+        padding: 20px;
+      }
+      label {
+        display: block;
+        margin-top: 10px;
+      }
+      button {
+        margin-top: 20px;
+        padding: 5px 15px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>ตั้งค่าการแสดงผล</h2>
+
+    <label
+      >Background Color:
+      <input type="color" id="bgColor" />
+    </label>
+
+    <label
+      >Font Color:
+      <input type="color" id="fontColor" />
+    </label>
+
+    <label
+      >Font Size:
+      <select id="fontSize">
+        <option value="small">Small</option>
+        <option value="medium">Medium</option>
+        <option value="large">Large</option>
+      </select>
+    </label>
+
+    <br />
+    <button id="saveBtn">Save</button>
+    <button id="resetBtn">Reset</button>
+
+    <script src="p10_code.js"></script>
+  </body>
+</html>

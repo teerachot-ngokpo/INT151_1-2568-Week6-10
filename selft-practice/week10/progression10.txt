@@ -1,0 +1,17 @@
+week10
+โจทย์ที่ 1 คือโจทย์ที่ทำในห้องโดยสร้างแทบเปลี่ยนสี backgroud กับ font และแทบปรับขนาด font dropdown โดยมี small meduim large แล้วมีปุ่ม save เพื่อเก็บข้อมูล
+แทบสี backgroud กับ font และขนาด font ที่เลือกไว้ใน localstorage และทำการเปลี่ยนหน้าเว็ปตามค่าที่เลือก และปุ่ม reset โดยลบข้อมูลจาก localstorage และคืนค่า web เป็นแบบเดิม
+โดย code ผมสร้าง document.addEventListener("DOMContentLoaded") เพื่อให้ code ภายในทำงานเมื่อโหลดหน้าเว็ป ภายในสร้างตัวแปร
+savedBg,sevedFont,sevedSize เพื่อเก็บเป็น localstorage ของ bgColor,fontColor,fontSize จากนั้นตั้ง if กลุ่มแรกเป็นเมื่อโหลดเว็ปให้ style.backgroundColor = savedBg
+style.color = savedFont และให้ขนาด font แสดงตาม savedSize จากนั้นให้ value ใน bgColor,fontColor,fontSize = savedBg,sevedFont,sevedSize
+จากนั้นทำ event ให้ปุ่ม save โดย addEventListener เป็น click ภายในตั้งตัวแปร bg เก็บ value ของ bgColor, font เก็บ value ของ fontColor และ size เก็บ value ของ fontSize
+เมื่อกด click ให้เก็บ value ที่เลือก ไว้ใน localstorage และแสดงผลที่หน้าเว็ป 
+ต่อมาเป็นสร้าง function applyFontSize เพื่อไว้เรียกใช้สำหรับแสดงผลขนาด font มี paramiter size ที่รับค่าจาก fontSize แล้วนำไปทำ switch case
+โดยมีสาม case 1.คือถ้าเป็น "small" ให้ตั้ง style.fontSize = "14px" 2.คือถ้าเป็น meduim ให้ตั้ง style.fontSize = "18px" 3.ถ้าเป็น large ให้ตั้ง style.fontSize = "24px"
+ต่อมาคือปุ่ม reset ตั้ง addEventListener เป็น click เมื่อทำงานจะทำการ clear localstorage และตั้ง style.backgroundColor = "#ffffff",style.color = "#000000"; และ 
+style.fontSize = "18px" จากนั้นให้ value ของ bgColor = #ffffff, value ของ fontColor = #000000 และ fontSize = meduim
+
+โจทย์ที่ 2 คือโจทย์ของ project quote โดยให้สร้าง function loadQuotes เพื่อโหลด quote จาก localstorage มาแสดงผลและ saveQuotes เพื่อ save quote ที่สร้างเข้า localstorage
+โดน ผมทำการสร้าง saveQuotes ก่อน การทำงาน function คือเมื่อถูกเรียกใช้เก็บ localstorage เป็น setitem โดยชื่อ quote และเก็บ quotes เป็น JSON โดยใช้ JSON.stringify เพื่อแปลงข้อมูล javascript อยู่ในรูปของ JSON
+จากนั้นทำ loadQuotes โดยภายใน function สร้างตัวแปร storedQuotes เพื่อ getitem ข้อมูลจาก localstorage ที่ชื่อ quote จากนั้นเข้า if ทำงานโดย quotes = JSON.parse(storedQuotes)
+เพื่อแปลงข้อมูลที่อยู่ในรูปของ JSON มาเป็น object และ else ให้ quotes ใช้ function getAllQuotes

@@ -6,3 +6,15 @@ Matcha และตั้ง attribute "special และทำให้ text �
 และ set value ของ idAttr เป็น special จากนั้นใช้ pElement.setAttributeNode(idAttr)
 เพื่อให้ attribute id กับ pElement จากนั้นใช้ pElement.setAttribute("style","color:green")
 เพื่อทำให้ text เป็นสีเขียว และ divElement.appendChild(pElement) เพื่อใส่ pElement ใน divElement
+และตั้งตัวแปร pText เพื่อสร้าง textnode("Matcha") และ appendChild(pText) ใน pElement
+เพื่อใส่ "Matcha" ลงไปใน <li>
+ 
+โจทย์ข้อ 2. แสดง attribute ทุกอันของ <li>Matcha<li>
+โดยผมใช้ for loop ในการช่วย แสดง โดยให้ i แทนจำนวน loop และในทุกครั้งให้แสดง
+ชื่อattributeกับ value attribute ของ attribute นั้นๆ
+
+โจทย์ข้อ 3. แสดง previous element sibling ขอว <li>Matcha<li>
+สร้างตัวแปร Menu เพื่อเลือก qurry ที่ id = drink
+และสร้างตัวแปร MatchaMenu = Menu.lastElementChild เพราะ <li>Matcha<li> คือ element ล่าสุดใน drink
+และสร้างตัวแปร previousMemu = MatchaMenu.previousElementSibling โดยอิงจากตัวแปร MatchaMenu เพื่อเข้าถึง elementsibling ก่อนหน้า
+แล้วให้แสดงออกมา

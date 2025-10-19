@@ -1,0 +1,22 @@
+week09
+โจทย์ข้อ 1 คือ ทำให้เวลากดปุ่มแล้วขึ้นข้อความโดยมีสามกรณี 1.แสดง password and confirm do not match ,check again เป็นสีแดงเมื่อใส่confirm-password ไม่ตรงกับ password
+2.แสดง missing some value ,please try again เป็นสีแดงเมื่อใส่ข้อมูลไม่ครบ
+3.your data complete เป็นสีเขียวเมื่อใส่ข้อมูลถูกต้อง
+โดย ผมทำการตั้งตัวแปรให้กับ form,button,display,username,email,password,confirm-password แล้ว querySelector
+จากนั้นทำ event ให้ button ใช้เป็น click โดยใส่ e.preventDefault(); เพื่อไม่ให้กดแล้วเปลี่ยนหน้า
+จากนั้นใส่ if เพื่อสร้างเงื่อไขโดยมี 2 เงื่อนไขคือ 1.ตรวจว่า value ของ password กับ confirm-password ตรงกันไหม ถ้าไม่ตรงจะเข้ากรณีแรก
+2.ตรวจความยาวของ value username,eamil,password,confirm ว่าเป็น 0 ไหม ถ้าไม่ตรงจะเข้ากรณีสอง
+ถ้าไม่ตรงกับอันไหนก็จะแสดงกรณีที่สาม
+
+โจทย์ข้อ 2 คือแสดง You pressed: ทีละบรรดทัดตามด้วยปุ่มที่ user พิมทุกครั้ง และหาก user กด enter จะแสดงตัวอักษรเป็นสีฟ้า
+โดยผมสร้างตัวแปร keyInput,keylog เพื่อทำ querySelector จากนั้นทำ event ให้ keyInput โดยใช้ keydown เพื่อรับปุ่มที่พิมพ์
+โดยสร้างตัวแปร p ให้ดึง querySelector มา แล้วทำ if 
+โดยเมื่อกดปุ่ม enter จะแสดงตัวอักษรเป็นสีฟ้า
+นอกนั้นเป็นสีดำ จากนั้นให้ keyLog.appendChild(p); เพื่อแสดงข้อความทีละบรรทัด
+
+โจทย์ข้อ 3 คือ project quote ที่ต้องสร้างปุ่ม save edit delete และ random
+โดนสร้างตัวแปรดึง quoteList form contentInput authorInput idInput randomBtn randomDisplay
+โดยเวลากด save quote จะทำการ Submit value จาก contentInput กับ authorInput และสร้าง id ให้กับ quote นั้น
+ต่อมา edit จะทำการดึง quote จาก id มาแล้วเมื่อ กดปุ่ม save quote ก็จะทำการ update quote นั้น
+delete จะทำการลบข้อมูลออกจากหน้าเว็ปโดยอิงจาก id และลบออกจากข้อมูล
+random จะทำการสุ่ม id จาก quote มาแล้วดึงข้อความมาแสดงที่ randomDisplay
